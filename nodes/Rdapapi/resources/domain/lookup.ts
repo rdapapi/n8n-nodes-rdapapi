@@ -18,8 +18,14 @@ export async function keepNotFoundAsData(
 	items: INodeExecutionData[],
 	response: IN8nHttpFullResponse,
 ): Promise<INodeExecutionData[]> {
-	if (response.statusCode < 400 || response.statusCode === 404) {
+	if (response.statusCode < 400) {
 		return items;
+	}
+
+	if (response.statusCode === 404) {
+		const domain = this.getNodeParameter('domain') as string;
+
+		return items.map((item) => ({ ...item, json: { domain, ...item.json } }));
 	}
 
 	const body = (response.body ?? {}) as JsonObject;
