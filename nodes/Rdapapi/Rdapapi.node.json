@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-rdapapi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Development"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/rdapapi/n8n-nodes-rdapapi?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://rdapapi.io/docs"
+			}
+		]
+	}
+}
