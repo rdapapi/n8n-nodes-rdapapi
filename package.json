@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-rdapapi",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for RDAP API: domain registration data (registrar, dates, status, nameservers, contacts) across every TLD, with WHOIS fallback.",
 	"license": "MIT",
 	"homepage": "https://rdapapi.io/integrations",
